@@ -1,0 +1,14 @@
+:root {
+  --bg-a: #fff4e8;
+  --bg-b: #d8ecff;
+  --panel: #ffffff;
+  --panel-muted: #f5f9ff;
+  --text-main: #1f2d3d;
+  --text-muted: #52657b;
+  --accent: #0f6cf2;
+  --accent-hover: #0b57c4;
+  --success: #1a7f49;
+  --error: #bb2d3b;
+  --border: #c9d6e7;
+  --shadow: 0 18px 40px rgba(18, 40, 72, 0.12);
+}

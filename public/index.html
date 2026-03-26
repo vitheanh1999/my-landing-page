@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paperclip | Team Launch Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="login-view" class="auth-card" aria-label="Login form">
+        <p class="eyebrow">Paperclip MVP</p>
+        <h1>Login to your launch workspace</h1>
+        <p class="subtitle">
+          Use your company email to enter the internal launch hub.
+        </p>
+
+        <form id="login-form" novalidate>
+          <label for="login-email">Work email</label>
+          <input id="login-email" name="email" type="email" autocomplete="email" required />
+
+          <label for="login-password">Password</label>
+          <input
+            id="login-password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            required
+          />
+
+          <button id="login-button" type="submit">Login</button>
+          <p id="login-status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="landing-view" class="landing is-hidden" aria-label="Post-login landing page">
+        <header class="landing-header">
+          <div>
+            <p class="eyebrow">Welcome Back</p>
+            <h2 id="welcome-title">Team Member</h2>
+          </div>
+          <button id="logout-button" class="ghost" type="button">Logout</button>
+        </header>
+
+        <section class="hero">
+          <h3>Ship ideas to production with one focused launch loop.</h3>
+          <p>
+            Capture context, align priorities, and move from rough notes to shipping tasks with less
+            friction.
+          </p>
+        </section>
+
+        <section class="metrics" aria-label="Launch highlights">
+          <article>
+            <p class="metric-value">3x</p>
+            <p class="metric-label">faster decision cycles</p>
+          </article>
+          <article>
+            <p class="metric-value">24h</p>
+            <p class="metric-label">average idea-to-ticket time</p>
+          </article>
+          <article>
+            <p class="metric-value">100%</p>
+            <p class="metric-label">traceable launch context</p>
+          </article>
+        </section>
+
+        <section class="signup-panel" aria-label="Invite form">
+          <h3>Invite another teammate</h3>
+          <p>Capture one more interested user while momentum is high.</p>
+
+          <form id="signup-form" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+
+            <label for="company">Company (optional)</label>
+            <input id="company" name="company" type="text" autocomplete="organization" />
+
+            <button id="submit-button" type="submit">Save Invite</button>
+            <p id="form-status" class="status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

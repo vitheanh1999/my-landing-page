@@ -1,0 +1,84 @@
+.auth-card h1 {
+  margin: 0.4rem 0 0.9rem;
+  font-size: clamp(1.7rem, 4.8vw, 2.5rem);
+  line-height: 1.06;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0 0 1.25rem;
+  color: var(--text-muted);
+  max-width: 46ch;
+}
+
+form {
+  display: grid;
+  gap: 0.62rem;
+}
+
+label {
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.72rem 0.84rem;
+  font: inherit;
+  color: inherit;
+}
+
+input:focus {
+  outline: 2px solid color-mix(in oklab, var(--accent) 45%, white);
+  outline-offset: 2px;
+}
+
+button {
+  margin-top: 0.45rem;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  color: white;
+  background: var(--accent);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  opacity: 0.62;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 1.2rem;
+  margin: 0.4rem 0 0;
+  font-weight: 500;
+}
+
+.status[data-state="success"] {
+  color: var(--success);
+}
+
+.status[data-state="error"] {
+  color: var(--error);
+}
+
+.status[data-state="loading"] {
+  color: var(--text-muted);
+}

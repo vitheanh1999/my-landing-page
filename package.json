@@ -1,0 +1,13 @@
+{
+  "name": "paperclip-mvp-signup",
+  "version": "1.0.0",
+  "description": "MVP landing page with signup capture and persistence",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
